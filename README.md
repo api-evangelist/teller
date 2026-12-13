@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Teller is a unified banking API providing real-time access to bank accounts, transactions, balances, identity data, and payment initiation across US financial institutions. Connect to thousands of banks and credit unions through a single integration. Teller uses mutual TLS (mTLS) for application authentication and access tokens obtained via Teller Connect for per-account authorization.
+Teller is a unified banking API that provides real-time access to bank accounts, transaction histories, balances, identity verification data, and payment initiation capabilities across a wide network of U.S. financial institutions. Developers can connect to thousands of banks and credit unions through a single, consistent integration, simplifying fintech development. The platform employs mutual TLS (mTLS) for secure application authentication and uses access tokens obtained via Teller Connect to ensure per‑account authorization, offering robust security and compliance for financial applications.
 
 **Areas:** Banking · Financial Data · Fintech · Open Banking · Transaction · Unified API
 
@@ -188,6 +188,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://teller.io/)
 - [Documentation](https://teller.io/docs)
+- [Getting started](https://teller.io/docs/guides/quickstart/)
 - [Blog](https://teller.io/blog)
 - [Terms of service](https://teller.io/legal/user/terms/)
 - [Privacy policy](https://teller.io/legal/user/privacy/)
